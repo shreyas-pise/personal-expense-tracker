@@ -15,7 +15,7 @@ The application includes separate user and administrator functionality, with an 
 
 ## Project Background
 
-This project was developed as part of my **Second Year Bachelor of Computer Applications (BCA)** coursework. It was undertaken to apply software development concepts, database management, and object-oriented programming to a practical financial management application.
+This project was developed as part of my **Second Year Bachelor of Computer Applications (BCA)** coursework at **Kristu Jayanti College (KJC)**. It was undertaken to apply software development concepts, database management, and object-oriented programming to a practical financial management application.
 
 
 ## Features
