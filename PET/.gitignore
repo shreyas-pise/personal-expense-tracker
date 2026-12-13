@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.publishsettings
+Properties/serviceDependencies.local.json*
+Properties/PublishProfiles/*.pubxml
+Properties/PublishProfiles/*.pubxml.user

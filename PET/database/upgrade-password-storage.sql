@@ -1,0 +1,18 @@
+USE [userreg];
+GO
+
+IF COL_LENGTH(N'dbo.Users', N'PasswordHash') IS NULL
+BEGIN
+    ALTER TABLE dbo.Users ADD PasswordHash NVARCHAR(256) NULL;
+END
+GO
+
+IF COL_LENGTH(N'dbo.Users', N'Password') IS NOT NULL
+BEGIN
+    ALTER TABLE dbo.Users ALTER COLUMN Password NVARCHAR(MAX) NULL;
+END
+ELSE
+BEGIN
+    ALTER TABLE dbo.Users ADD Password NVARCHAR(MAX) NULL;
+END
+GO
