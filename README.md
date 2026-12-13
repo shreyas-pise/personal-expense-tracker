@@ -12,6 +12,12 @@ Personal Expense Tracker (PET) is a desktop-based financial management applicati
 
 The application includes separate user and administrator functionality, with an account approval mechanism and database-backed financial records.
 
+
+## Project Background
+
+This project was developed as part of my **Second Year Bachelor of Computer Applications (BCA)** coursework. It was undertaken to apply software development concepts, database management, and object-oriented programming to a practical financial management application.
+
+
 ## Features
 
 ### User Management
